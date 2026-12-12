@@ -64,13 +64,23 @@ Rf = 15K *2=30KΩ
 
 
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1385" alt="WhatsApp Image 2026-12-12 at 4 12 55 PM" src="https://github.com/user-attachments/assets/33c49c20-99b2-4b77-bcdb-8ae9c6d49af2" />
+<img width="1600" height="1049" alt="WhatsApp Image 2026-12-12 at 4 12 56 PM" src="https://github.com/user-attachments/assets/eb09d2db-5e43-47be-b040-624b30d0dec7" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-12 at 4 12 55 PM (1)" src="https://github.com/user-attachments/assets/378d1261-b899-43d1-97a8-3d6c86338794" />
+<img width="1366" height="699" alt="WhatsApp Image 2026-12-12 at 4 12 56 PM (1)" src="https://github.com/user-attachments/assets/5423d3f3-5445-4573-a5dd-41f664aa76d1" />
 
 
   **TABULATION:**
- 
+ <img width="1600" height="699" alt="WhatsApp Image 2026-12-12 at 4 12 57 PM" src="https://github.com/user-attachments/assets/5aebee97-231d-4504-a614-a0b15d3e5060" />
+<img width="1586" height="690" alt="WhatsApp Image 2026-12-12 at 4 12 57 PM (1)" src="https://github.com/user-attachments/assets/80f595f8-2b36-4a9d-abe2-45220e1b755c" />
+
+
+  **Graph:**
+<img width="1362" height="964" alt="WhatsApp Image 2026-12-12 at 4 12 55 PM (2)" src="https://github.com/user-attachments/assets/af2a76a5-2d07-4747-9944-265857ca0684" />
+![Uploading WhatsApp Image 2026-12-12 at 4.12.56 PM (2).jpeg…]()
 
 
 
